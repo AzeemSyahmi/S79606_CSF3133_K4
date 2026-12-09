@@ -1,0 +1,156 @@
+/* ===== General ===== */
+body { 
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa; }
+
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+/* ===== 2. Side navigation (fixed, left) ===== */
+.sidenav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 140px;
+    height: 100%;
+    background-color: #1a237e;
+    padding-top: 20px;
+}
+.sidenav a {
+    display: block;
+    padding: 12px 20px;
+    color: white;
+    text-decoration: none;
+    transition: background-color 0.3s, padding-left 0.3s; /* hover effect */
+}
+.sidenav a:hover { background-color: #3949ab; padding-left: 28px; }
+
+/* Content is pushed right by the nav width so nothing is covered */
+main { margin-left: 140px; }
+.section { padding: 30px 20px; }
+.page-section {
+    margin-top: 35px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+/* ===== 1. Banner with semi-transparent overlay ===== */
+.banner {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.banner img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.banner-overlay {
+  position: absolute;
+  top: 58%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(15, 23, 42, 0.55); /* Semi-transparent dark overlay */
+  color: #ffffff;
+  text-align: center;
+  padding: 20px 36px;
+  border-radius: 10px;
+  width: max-content;
+  max-width: 90%;
+}
+
+.banner-overlay h1 {
+  margin: 0 0 6px;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.banner-overlay p {
+  margin: 0;
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+
+
+/* ===== 3. Profile card ===== */
+.card {
+    max-width: 320px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+    background: #f5f5f5;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+.avatar { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; } /* round image */
+.card h3 { margin: 10px 0 0; }
+.title { color: #666; margin: 4px 0 10px; }
+.social a { margin: 0 6px; color: #1a237e; text-decoration: none; }
+.social a:hover { text-decoration: underline; }
+.card button {
+    margin-top: 15px;
+    padding: 8px 24px;
+    border: none;
+    border-radius: 5px;
+    background-color: #1a237e;
+    color: white;
+    cursor: pointer;
+}
+.card button:hover { background-color: #3949ab; }
+
+/* ===== 4. Form  ===== */
+
+.form-box {
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0.9); /* keeps form readable over image */
+    border-radius: 10px;
+}
+.form-box h2 { margin-top: 0; }
+form label { display: block; margin: 12px 0 4px; font-weight: bold; }
+form input, form select {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+form button {
+    margin-top: 18px;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2e7d32;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+/* ===== 5. Progress bar ===== */
+.progress-container { background: #ddd; height: 20px; border-radius: 10px; overflow: hidden; }
+.progress-bar { background: #4caf50; height: 100%; width: 0; transition: width 0.3s; }
+#percent { margin: 6px 0 0; font-weight: bold; }
+#status { margin: 4px 0 0; color: #2e7d32; font-weight: bold; min-height: 1.2em; }
+
+/* ===== Responsive: screens narrower than 768px ===== */
+@media (max-width: 768px) {
+    .sidenav { width: 80px; }
+    .sidenav a { padding: 10px; font-size: 0.9rem; }
+    main { margin-left: 80px; }
+    .banner img { height: 220px; }
+    .banner-overlay { padding: 10px 15px; width: 80%; box-sizing: border-box; }
+    .join { padding: 20px 10px; }
+    .form-box { padding: 15px; max-width: 100%; }
+    form input, form select, form button { font-size: 1.1rem; padding: 12px; } /* easier to tap */
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club Membership Page</title>
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+    <nav class="sidenav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <main>
+        <!-- 1. Banner image with semi-transparent text overlay -->
+        <header class="banner">
+            <img src="banner2.jpg" alt="Students exercising together on campus">
+            <div class="banner-overlay">
+                <h1>KampusFit Club</h1>
+                <p>Stay active. Stay strong. Stay together.</p>
+            </div>
+        </header>
+
+        <!-- About section -->
+        <section id="about" class="page-section">
+            <h2>About the Club</h2>
+            <p>KampusFit is a student club that brings UMT students together for fun, regular
+               physical activity. We run weekly running, badminton, futsal and gym sessions
+               for all fitness levels, so everyone is welcome to join.</p>
+        </section>
+
+        <!-- 3. Coach section with profile card -->
+        <section id="coach" class="page-section">
+            <h2>Meet the Coach</h2>
+            <div class="card">
+                <img class="avatar" src="coach.jpg" alt="Coach Syah smiling">
+                <h3>Coach Syah</h3>
+                <p class="title">Head Fitness Coach</p>
+                <p>Certified trainer with five years of experience helping students build healthy habits.</p>
+                <div class="social">
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+                </div>
+                <button type="button" id="contact">Contact</button>
+            </div>
+        </section>
+
+         <!-- 4. Join section: sign-up form placed on a background image -->
+        <section id="join" class="page-section">
+            <div class="form-box">
+                <h2>Join Us</h2>
+
+                <!-- 5. Progress bar above the form -->
+                <div class="progress-container">
+                    <div class="progress-bar" id="bar"></div>
+                </div>
+                <p id="percent">0%</p>
+                <p id="status" aria-live="polite"></p>
+
+                <form id="signup">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Ahmad Bin Ali">
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required placeholder="ahmad@gmail.com">
+
+                    <label for="phone">Phone number</label>
+                    <input type="tel" id="phone" name="phone" pattern="[0-9+\- ]{9,15}" title="Enter 9 to 15 digits" required placeholder="011-12556699">
+
+                    <label for="activity">Preferred activity</label>
+                    <select id="activity" name="activity" required>
+                        <option value="">-- Select --</option>
+                        <option value="running">Running</option>
+                        <option value="badminton">Badminton</option>
+                        <option value="futsal">Futsal</option>
+                        <option value="gym">Gym</option>
+                    </select>
+
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- External JavaScript -->
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>
+
