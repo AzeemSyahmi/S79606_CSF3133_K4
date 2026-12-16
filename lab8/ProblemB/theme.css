@@ -1,0 +1,105 @@
+/* Theme variables: brand colour and body font */
+:root {
+  --bs-primary: #6D28D9;
+  --bs-primary-rgb: 109, 40, 217;
+  --bs-body-font-family: "Inter", Arial, sans-serif;
+}
+
+/* Headings use the second Google Font */
+h1, h2, h3, .navbar-brand {
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+/* Readable paragraphs */
+p {
+  line-height: 1.6;
+}
+
+/* Navigation bar and the current link */
+.navbar {
+  background-color: var(--bs-primary);
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: center;
+}
+
+.navbar-dark .navbar-nav .nav-link.active {
+  color: #FBBF24;
+  border-bottom: 2px solid #FBBF24;
+}
+
+/* Branded amber buttons */
+.btn-primary {
+  --bs-btn-bg: #FBBF24;
+  --bs-btn-border-color: #FBBF24;
+  --bs-btn-color: #1E1B4B;
+  --bs-btn-hover-bg: #F59E0B;
+  --bs-btn-hover-border-color: #F59E0B;
+  --bs-btn-hover-color: #1E1B4B;
+  --bs-btn-active-bg: #F59E0B;
+  --bs-btn-active-border-color: #F59E0B;
+  --bs-btn-active-color: #1E1B4B;
+  font-weight: 600;
+}
+
+/* Header background and white text */
+.hero {
+  color: #fff;
+  background-image: linear-gradient(135deg, #1E1B4B, #6D28D9);
+  background-size: cover;
+}
+
+/* Keep section titles clear of the sticky navbar */
+header, section {
+  scroll-margin-top: 4rem;
+}
+
+/* Product cards lift on hover */
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* Picture areas */
+.product-img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    display: block;
+    padding: 10px;
+    background-color: white;
+}
+
+.picture-mouse {
+  background-image: linear-gradient(135deg, #C4B5FD, #6D28D9);
+}
+
+.picture-hub {
+  background-image: linear-gradient(135deg, #FBBF24, #6D28D9);
+}
+
+.picture-stand {
+  background-image: linear-gradient(135deg, #A5B4FC, #1E1B4B);
+}
+
+.price {
+  color: var(--bs-primary);
+  font-weight: 600;
+}
+
+/* Footer */
+footer {
+  background-color: #212529;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
