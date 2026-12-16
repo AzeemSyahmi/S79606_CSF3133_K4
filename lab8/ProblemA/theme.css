@@ -1,0 +1,143 @@
+/* 1. Theme variables: brand colours and fonts */
+:root {
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-color: #22333B;
+  --bs-body-font-family: "Inter", Arial, sans-serif;
+}
+
+/* 2. Headings */
+h1, h2, h3, .navbar-brand {
+  font-family: "Playfair Display", Georgia, serif;
+  color: var(--brand-dark);
+}
+
+.heading {
+  margin-bottom: 2rem;
+}
+
+.heading::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 3px;
+  margin-top: 0.5rem;
+  background-color: var(--brand-accent);
+}
+
+.centred {
+  text-align: center;
+}
+
+.centred::after {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Stop the sticky navbar covering section titles */
+#home, section {
+  scroll-margin-top: 4rem;
+}
+
+/* 3. Navigation bar */
+.navbar {
+  background-color: var(--brand);
+}
+
+.navbar-brand {
+  color: #fff;
+}
+
+.navbar-dark .navbar-nav .nav-link.active {
+  color: var(--brand-accent);
+  border-bottom: 2px solid var(--brand-accent);
+}
+
+/* 4. Branded button */
+.btn-accent {
+  --bs-btn-bg: #F2B544;
+  --bs-btn-border-color: #F2B544;
+  --bs-btn-color: #0B3C49;
+  --bs-btn-hover-bg: #E0A22E;
+  --bs-btn-hover-border-color: #E0A22E;
+  --bs-btn-hover-color: #0B3C49;
+  --bs-btn-active-bg: #E0A22E;
+  --bs-btn-active-border-color: #E0A22E;
+  --bs-btn-active-color: #0B3C49;
+  font-weight: 600;
+}
+
+/* 5. Hero slides use gradients instead of photos */
+.hero {
+  min-height: 28rem;
+  padding: 3rem 15%;
+  color: #fff;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  background-size: cover;
+}
+
+.hero h1, .hero h2 {
+  color: #fff;
+}
+
+.hero .btn {
+  text-shadow: none;
+}
+
+.hero-1 {
+  background-image: linear-gradient(135deg, #0E7490, #0B3C49);
+}
+
+.hero-2 {
+  background-image: linear-gradient(135deg, #0B3C49, #0E7490);
+}
+
+.hero-3 {
+  background-image: linear-gradient(135deg, #8A5A12, #0B3C49);
+}
+
+/* 6. Rooms */
+.sand {
+  background-color: var(--brand-sand);
+}
+
+.room-picture {
+  height: 10rem;
+  border-radius: var(--bs-card-inner-border-radius) var(--bs-card-inner-border-radius) 0 0;
+  background-size: cover;
+}
+
+.room-garden {
+  background-image: linear-gradient(135deg, #8CCBD6, #0E7490);
+}
+
+.room-sea {
+  background-image: linear-gradient(135deg, #F2B544, #0E7490);
+}
+
+.room-family {
+  background-image: linear-gradient(135deg, #BDE3EA, #0B3C49);
+}
+
+.card.popular {
+  border: 2px solid var(--brand);
+}
+
+/* 7. Footer */
+footer {
+  background-color: var(--brand-dark);
+  color: #fff;
+}
+
+footer h2 {
+  color: #fff;
+  text-transform: uppercase;
+}
+
+footer a {
+  color: #fff;
+}
